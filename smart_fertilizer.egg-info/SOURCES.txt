@@ -1,0 +1,12 @@
+setup.py
+backend/app.py
+backend/training_model.py
+backend/models/utils/api_helpers.py
+backend/models/utils/data_preprocessor.py
+backend/models/utils/model_loader.py
+backend/models/utils/setup.py
+smart_fertilizer.egg-info/PKG-INFO
+smart_fertilizer.egg-info/SOURCES.txt
+smart_fertilizer.egg-info/dependency_links.txt
+smart_fertilizer.egg-info/requires.txt
+smart_fertilizer.egg-info/top_level.txt

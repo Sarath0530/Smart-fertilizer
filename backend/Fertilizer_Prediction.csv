@@ -1,0 +1,11 @@
+Temperature,Humidity,Moisture,Nitrogen,Phosphorus,Potassium,Fertilizer,Fertilizer_Amount
+26,52,20,90,40,40,Urea,15
+30,80,50,20,50,30,DAP,20
+35,70,60,40,20,50,14-35-14,25
+20,90,85,10,10,10,Ammonium Sulphate,12
+28,60,40,60,30,20,Potash,18
+33,65,55,70,20,10,10-26-26,22
+25,75,70,50,40,30,Urea,14
+32,68,45,30,60,20,DAP,19
+27,80,50,25,35,45,14-35-14,20
+29,72,65,55,45,15,Potash,17

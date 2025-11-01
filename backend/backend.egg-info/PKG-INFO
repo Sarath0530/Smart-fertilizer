@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: backend
+Version: 1.0.0
+Requires-Python: >=3.9
+Requires-Dist: flask
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: requests
+Dynamic: requires-dist
+Dynamic: requires-python
